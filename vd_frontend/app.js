@@ -184,7 +184,7 @@ const els = {
 
 let apiBase =
   localStorage.getItem(STORAGE_KEY_API) ||
-  "http://127.0.0.1:8000";
+  "https://mini-project-dvwr.onrender.com";
 
 els.apiBaseInput.value = apiBase;
 
