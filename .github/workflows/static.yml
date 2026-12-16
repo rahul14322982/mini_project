@@ -7,7 +7,7 @@ on:
       - main
     paths:
       - 'vd_frontend/**'
-      - '.github/workflows/deploy.yml'
+      - '.github/workflows/static.yml'
   workflow_dispatch:
 
 permissions:
